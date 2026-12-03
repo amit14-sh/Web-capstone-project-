@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foodie – Delicious food, delivered to you</title>
+  <meta name="description" content="Foodie is a food delivery app. Order from your favorite restaurants and get meals delivered fast, fresh and hot.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Foodie</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#app">App</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a class="btn btn-outline" href="#app">Login</a>
+        <a class="btn btn-solid" href="#app">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Delicious food,<br>delivered to you</h1>
+          <p>Order from your favorite restaurants and get your meal delivered fast, fresh, and hot. Discover the best food in your city with Foodie!</p>
+          <a class="btn btn-solid" href="#restaurants">Order Now</a>
+        </div>
+        <img class="hero-img" src="/Gemini_Generated_Image_c5i4d3c5i4d3c5i4 (3).png" alt="A pepperoni pizza on a white plate, seen from above" width="600" height="450">
+      </div>
+    </section>
+
+    <div class="container">
+      <form class="search-card" action="#restaurants" role="search">
+        <label class="sr-only" for="location">Your location</label>
+        <input type="text" id="location" name="location" placeholder="Enter your location" required>
+        <label class="sr-only" for="category">Category</label>
+        <select id="category" name="category">
+          <option>All Categories</option>
+          <option>Pizza</option><option>Burgers</option><option>Sushi</option>
+          <option>Indian</option><option>Chinese</option><option>Desserts</option>
+        </select>
+        <button class="btn btn-solid" type="submit">Search</button>
+      </form>
+    </div>
+
+    <section class="section" id="categories" aria-labelledby="cat-title">
+      <div class="container">
+        <h2 id="cat-title">Browse by Category</h2>
+        <ul class="category-grid">
+          <li><a href="#restaurants"><span aria-hidden="true">🍕</span>Pizza</a></li>
+          <li><a href="#restaurants"><span aria-hidden="true">🍔</span>Burgers</a></li>
+          <li><a href="#restaurants"><span aria-hidden="true">🍣</span>Sushi</a></li>
+          <li><a href="#restaurants"><span aria-hidden="true">🍛</span>Indian</a></li>
+          <li><a href="#restaurants"><span aria-hidden="true">🍜</span>Chinese</a></li>
+          <li><a href="#restaurants"><span aria-hidden="true">🧁</span>Desserts</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-white" id="restaurants" aria-labelledby="rest-title">
+      <div class="container">
+        <h2 id="rest-title">Featured Restaurants</h2>
+        <ul class="restaurant-grid">
+          <li><article class="rest-card">
+            <img src="/Gemini_Generated_Image_c5i4d3c5i4d3c5i4.png" alt="Pizza Palace: a pepperoni pizza" width="400" height="300">
+            <div class="rest-body"><h3>Pizza Palace</h3><p>Pizza, Italian</p><p class="rating"><span aria-label="Rated 4.8 out of 5">★ 4.8</span></p></div>
+          </article></li>
+          <li><article class="rest-card">
+            <img src="/Gemini_Generated_Image_c5i4d3c5i4d3c5i4 (1).png" alt="Burger Hub: a double cheeseburger" width="400" height="300">
+            <div class="rest-body"><h3>Burger Hub</h3><p>Burgers, Fast Food</p><p class="rating"><span aria-label="Rated 4.6 out of 5">★ 4.6</span></p></div>
+          </article></li>
+          <li><article class="rest-card">
+            <img src="/Gemini_Generated_Image_c5i4d3c5i4d3c5i4 (2).png" alt="Sushi World: a plate of sushi rolls" width="400" height="300">
+            <div class="rest-body"><h3>Sushi World</h3><p>Sushi, Japanese</p><p class="rating"><span aria-label="Rated 4.7 out of 5">★ 4.7</span></p></div>
+          </article></li>
+          <li><article class="rest-card">
+            <img src="/Gemini_Generated_Image_c5i4d3c5i4d3c5i4 (3).png" alt="Spice Route: a bowl of curry" width="400" height="300">
+            <div class="rest-body"><h3>Spice Route</h3><p>Indian, Curry</p><p class="rating"><span aria-label="Rated 4.5 out of 5">★ 4.5</span></p></div>
+          </article></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-pink" id="offers" aria-labelledby="offer-title">
+      <div class="container">
+        <h2 id="offer-title">Promo Offers</h2>
+        <ul class="offer-grid">
+          <li><span class="offer-icon" aria-hidden="true">🎉</span><div><h3>Get 30% OFF</h3><p>On your first order!</p></div></li>
+          <li><span class="offer-icon" aria-hidden="true">🚚</span><div><h3>Free Delivery</h3><p>On orders above $20</p></div></li>
+          <li><span class="offer-icon" aria-hidden="true">🍔</span><div><h3>Buy 1 Get 1 Free</h3><p>On burgers every Friday</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials" aria-labelledby="test-title">
+      <div class="container">
+        <h2 id="test-title">What Our Customers Say</h2>
+        <ul class="review-grid">
+          <li><figure class="review">
+            <img src="/download.webp" alt="Avatar of Sarah M." width="56" height="56">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"Foodie makes ordering food so easy and quick! The delivery is always on time."</blockquote>
+            <figcaption>Sarah M.</figcaption>
+          </figure></li>
+          <li><figure class="review">
+            <img src="/OIP 2.webp" alt="Avatar of James L." width="56" height="56">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"Great selection of restaurants and amazing offers. Highly recommend it to food lovers!"</blockquote>
+            <figcaption>James L.</figcaption>
+          </figure></li>
+          <li><figure class="review">
+            <img src="/OIP.webp" alt="Avatar of Priya S." width="56" height="56">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"The app is super user-friendly and the customer support is fantastic. Love Foodie!"</blockquote>
+            <figcaption>Priya S.</figcaption>
+          </figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-pink cta" id="app" aria-labelledby="app-title">
+      <div class="container">
+        <h2 id="app-title">Get the Foodie Experience</h2>
+        <p>Enjoy delicious meals and convenient food delivery with Foodie. Sign up for offers and updates.</p>
+        <form class="signup-form" action="#" method="post">
+          <label class="sr-only" for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <label class="sr-only" for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="Email address" required>
+          <button class="btn btn-solid" type="submit">Explore Foodie</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">Foodie</p>
+      <p>Delicious food delivered to your doorstep.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </nav>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+      </ul>
+      <p class="copy">&copy; 2026 Foodie. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
